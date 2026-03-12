@@ -1,4 +1,4 @@
-public class StringJoin {
+public class Stringjoining {
 
     public static void main(String[] args) {
         
