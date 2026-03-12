@@ -1,0 +1,26 @@
+public class OOPSBannerApp {
+
+    // Part 2: Inner Class (can be static nested for simplicity or just an inner class)
+    public static class CharacterPatternMap {
+        private Character character;
+        private String[] pattern;
+
+        // Constructor
+        public CharacterPatternMap(Character character, String[] pattern) {
+            this.character = character;
+            this.pattern = pattern;
+        }
+
+        // Getters
+        public Character getCharacter() {
+            return character;
+        }
+
+        public String[] getPattern() {
+            return pattern;
+        }
+    }
+
+    // Part 1: Outer Class continues below with utility methods
+    // ...
+}
